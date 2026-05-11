@@ -1,0 +1,15 @@
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\bin\Release\shihab.exe.config
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\bin\Release\shihab.exe
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\bin\Release\shihab.pdb
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\bin\Release\Guna.UI2.dll
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\bin\Release\Memory.dll
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\bin\Release\Memory.xml
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\crackedbyShihab.csproj.AssemblyReference.cache
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\shmoxd.LOGIN.resources
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\shmoxd.MAIN.resources
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\BKL_SENSI_BRUTAL.Properties.Resources.resources
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\crackedbyShihab.csproj.GenerateResource.cache
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\crackedbyShihab.csproj.CoreCompileInputs.cache
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\crackedb.B4C104E7.Up2Date
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\shihab.exe
+C:\Users\shmoxd\Documents\BKL SENSI BRUTAL\BKL SENSI BRUTAL\obj\Release\shihab.pdb
